@@ -4,33 +4,29 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
 
-  <!-- Primary SEO Meta Tags -->
   <title>Classic Crew — Legacy Among Us Build Archive (2019 &amp; 2020)</title>
   <meta name="description" content="A preservation directory for legacy Among Us builds from 2019 and 2020. Download archived releases for Android, PC, iOS, and Linux.">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://amongusclassic.xyz">
 
-  <!-- Open Graph / Discord / Social Previews -->
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Classic Crew">
   <meta property="og:url" content="https://amongusclassic.xyz">
   <meta property="og:title" content="Classic Crew — Legacy Among Us Build Archive">
   <meta property="og:description" content="A preservation directory for legacy Among Us builds from 2019 and 2020. Download archived releases for Android, PC, iOS, and Linux.">
-  <meta property="og:image" content="https://amongusclassic.xyz">
+  <meta property="og:image" content="https://amongusclassic.xyz/assets/logo.png">
 
-  <!-- Twitter / X Card -->
   <meta name="twitter:card" content="summary">
   <meta name="twitter:url" content="https://amongusclassic.xyz">
   <meta name="twitter:title" content="Classic Crew — Legacy Among Us Build Archive">
   <meta name="twitter:description" content="A preservation directory for legacy Among Us builds from 2019 and 2020. Download archived releases for Android, PC, iOS, and Linux.">
-  <meta name="twitter:image" content="https://amongusclassic.xyz">
+  <meta name="twitter:image" content="https://amongusclassic.xyz/assets/logo.png">
 
-  <!-- Icons, Fonts & Inline Styles -->
   <link rel="icon" type="image/png" href="assets/favicon.png">
   <meta name="theme-color" content="#06B6D4">
-  <link rel="preconnect" href="https://googleapis.com">
-  <link rel="preconnect" href="https://gstatic.com" crossorigin>
-  <link href="https://googleapis.com" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
   <style>
     *, ::before, ::after { box-sizing: border-box; border-width: 0; border-style: solid; border-color: #232A34; }
     html { line-height: 1.5; -webkit-text-size-adjust: 100%; font-family: "IBM Plex Sans", system-ui, sans-serif; }
@@ -41,12 +37,18 @@
     img { display: block; max-width: 100%; }
     :focus-visible { outline: 2px solid #06B6D4; outline-offset: 2px; }
 
+    .hazard { height: 6px; background: repeating-linear-gradient(-45deg, #F5F557 0 8px, #0B0D10 8px 16px); }
+    .btn { box-shadow: 0 2px 0 #0E7490; }
+    .btn:active { transform: translateY(2px); box-shadow: none; }
+    .underline { text-decoration: underline; text-underline-offset: 3px; }
+
     .mx-auto { margin-left: auto; margin-right: auto; }
     .max-w-3xl { max-width: 48rem; }
     .max-w-xl { max-width: 36rem; }
     .px-5 { padding-left: 1.25rem; padding-right: 1.25rem; }
     .pt-8 { padding-top: 2rem; }
     .pb-10 { padding-bottom: 2.5rem; }
+    .py-8 { padding-top: 2rem; padding-bottom: 2rem; }
     .py-10 { padding-top: 2.5rem; padding-bottom: 2.5rem; }
     .py-4 { padding-top: 1rem; padding-bottom: 1rem; }
     .py-3 { padding-top: 0.75rem; padding-bottom: 0.75rem; }
@@ -60,21 +62,26 @@
     .mt-12 { margin-top: 3rem; }
     .mt-6 { margin-top: 1.5rem; }
     .mt-4 { margin-top: 1rem; }
+    .mt-3 { margin-top: 0.75rem; }
     .mt-2 { margin-top: 0.5rem; }
 
     .flex { display: flex; }
+    .inline-flex { display: inline-flex; }
     .grid { display: grid; }
     .flex-wrap { flex-wrap: wrap; }
     .items-center { align-items: center; }
     .items-baseline { align-items: baseline; }
     .justify-between { justify-content: space-between; }
     .gap-1 { gap: 0.25rem; }
+    .gap-1\.5 { gap: 0.375rem; }
     .gap-2\.5 { gap: 0.625rem; }
     .gap-4 { gap: 1rem; }
     .gap-5 { gap: 1.25rem; }
     .gap-x-3 { column-gap: 0.75rem; }
     .gap-y-1 { row-gap: 0.25rem; }
     .space-y-1 > :not([hidden]) ~ :not([hidden]) { margin-top: 0.25rem; }
+    .h-4 { height: 1rem; }
+    .w-4 { width: 1rem; }
     .h-7 { height: 1.75rem; }
     .w-7 { width: 1.75rem; }
 
@@ -88,7 +95,6 @@
     .text-accent { color: #06B6D4; }
     .text-canvas { color: #0B0D10; }
     .hover\:text-ink:hover { color: #F3F5F8; }
-    .underline { text-decoration: underline; text-underline-offset: 3px; }
 
     .font-sans { font-family: "IBM Plex Sans", system-ui, sans-serif; }
     .font-mono { font-family: "JetBrains Mono", ui-monospace, monospace; }
@@ -104,7 +110,6 @@
     .leading-relaxed { line-height: 1.625; }
     .tracking-heading { letter-spacing: -0.02em; }
     .tracking-wider { letter-spacing: 0.05em; }
-    .antialiased { -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; }
 
     .border { border-width: 1px; }
     .border-t { border-top-width: 1px; }
@@ -117,14 +122,15 @@
     .rounded-badge { border-radius: 2px; }
 
     .list-decimal { list-style-type: decimal; }
-    .marker\:font-mono ::marker { font-family: "JetBrains Mono", ui-monospace, monospace; }
-    .marker\:text-muted ::marker { color: #8E98A8; }
+    .marker\:font-mono li::marker { font-family: "JetBrains Mono", ui-monospace, monospace; }
+    .marker\:text-muted li::marker { color: #8E98A8; }
 
     @media (min-width: 640px) {
       .sm\:px-6 { padding-left: 1.5rem; padding-right: 1.5rem; }
       .sm\:pt-10 { padding-top: 2.5rem; }
       .sm\:pb-12 { padding-bottom: 3rem; }
       .sm\:py-12 { padding-top: 3rem; padding-bottom: 3rem; }
+      .sm\:py-10 { padding-top: 2.5rem; padding-bottom: 2.5rem; }
       .sm\:p-6 { padding: 1.5rem; }
       .sm\:text-3xl { font-size: 1.875rem; line-height: 2.25rem; }
       .sm\:grid-cols-\[10rem_1fr\] { grid-template-columns: 10rem 1fr; }
@@ -133,9 +139,15 @@
   </style>
 </head>
 
-
-
 <body class="bg-canvas text-ink font-sans antialiased">
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="crew" viewBox="0 0 24 24">
+      <rect x="2.5" y="9.5" width="4.5" height="8" rx="1.6" fill="currentColor" opacity=".72"/>
+      <path fill="currentColor" d="M11 3h3a4.5 4.5 0 0 1 4.5 4.5V18a1.5 1.5 0 0 1-1.5 1.5h-2a1 1 0 0 1-1-1V17h-3v1.5a1 1 0 0 1-1 1H8.5A1.5 1.5 0 0 1 7 18V7a4 4 0 0 1 4-4z"/>
+      <rect x="11" y="6.5" width="9.5" height="5.5" rx="2.75" fill="#BFE9F5"/>
+    </symbol>
+  </svg>
+  <div class="hazard" aria-hidden="true"></div>
   <div class="mx-auto max-w-3xl px-5 sm:px-6">
 
     <header class="border-b border-line pt-8 pb-10 sm:pt-10 sm:pb-12">
@@ -173,16 +185,16 @@
           <p class="mt-6 font-mono text-xs uppercase tracking-wider text-muted">Supported Platforms</p>
           <ul class="mt-2 divide-y divide-line border-y border-line">
             <li class="flex items-center justify-between gap-4 py-3">
-              <span class="rounded-badge border border-line px-2 py-0.5 font-mono text-xs text-muted">PC</span>
+              <span class="inline-flex items-center gap-1.5 rounded-badge border border-line px-2 py-0.5 font-mono text-xs text-muted"><svg class="h-4 w-4" style="color:#3F474E" aria-hidden="true"><use href="#crew"/></svg>PC</span>
               <span aria-label="2020 Build for PC is unavailable" class="rounded border border-line px-3.5 py-1.5 font-mono text-xs text-muted">Unavailable</span>
             </li>
             <li class="flex items-center justify-between gap-4 py-3">
-              <span class="rounded-badge border border-line px-2 py-0.5 font-mono text-xs text-muted">Android</span>
-              <a href="https://cdn.amongusclassic.xyz/cdn/ClassicCrew2020.apk" rel="noopener noreferrer" aria-label="Download 2020 Build for Android" class="rounded bg-accent px-3.5 py-1.5 text-sm font-medium text-canvas hover:bg-cyan-400">Download Build</a>
+              <span class="inline-flex items-center gap-1.5 rounded-badge border border-line px-2 py-0.5 font-mono text-xs text-muted"><svg class="h-4 w-4" style="color:#50EF39" aria-hidden="true"><use href="#crew"/></svg>Android</span>
+              <a href="https://cdn.amongusclassic.xyz/cdn/ClassicCrew2020.apk" rel="noopener noreferrer" aria-label="Download 2020 Build for Android" class="btn rounded bg-accent px-3.5 py-1.5 text-sm font-medium text-canvas hover:bg-cyan-400">Download Build</a>
             </li>
             <li class="flex items-center justify-between gap-4 py-3">
-              <span class="rounded-badge border border-line px-2 py-0.5 font-mono text-xs text-muted">iOS</span>
-              <a href="https://amongus.repressoh.it/" rel="noopener noreferrer" aria-label="Download 2020 Build for iOS" class="rounded bg-accent px-3.5 py-1.5 text-sm font-medium text-canvas hover:bg-cyan-400">Download Build</a>
+              <span class="inline-flex items-center gap-1.5 rounded-badge border border-line px-2 py-0.5 font-mono text-xs text-muted"><svg class="h-4 w-4" style="color:#D6E0F0" aria-hidden="true"><use href="#crew"/></svg>iOS</span>
+              <a href="https://amongus.repressoh.it/" rel="noopener noreferrer" aria-label="Download 2020 Build for iOS" class="btn rounded bg-accent px-3.5 py-1.5 text-sm font-medium text-canvas hover:bg-cyan-400">Download Build</a>
             </li>
           </ul>
         </article>
@@ -196,16 +208,16 @@
           <p class="mt-6 font-mono text-xs uppercase tracking-wider text-muted">Supported Platforms</p>
           <ul class="mt-2 divide-y divide-line border-y border-line">
             <li class="flex items-center justify-between gap-4 py-3">
-              <span class="rounded-badge border border-line px-2 py-0.5 font-mono text-xs text-muted">Android</span>
-              <a href="https://cdn.discordapp.com/attachments/1512604950369402880/1578501116004532265/CC.apk?ex=6b1515f9&amp;is=6b13c479&amp;hm=0eb5c1f5ee93819f5203463ecd2c5bf131762a7e198c7a84748e0de0df42cbc0&amp;" rel="noopener noreferrer" aria-label="Download 2019 Build for Android" class="rounded bg-accent px-3.5 py-1.5 text-sm font-medium text-canvas hover:bg-cyan-400">Download Build</a>
+              <span class="inline-flex items-center gap-1.5 rounded-badge border border-line px-2 py-0.5 font-mono text-xs text-muted"><svg class="h-4 w-4" style="color:#50EF39" aria-hidden="true"><use href="#crew"/></svg>Android</span>
+              <a href="https://cdn.discordapp.com/attachments/1512604950369402880/1578501116004532265/CC.apk?ex=6b1515f9&amp;is=6b13c479&amp;hm=0eb5c1f5ee93819f5203463ecd2c5bf131762a7e198c7a84748e0de0df42cbc0&amp;" rel="noopener noreferrer" aria-label="Download 2019 Build for Android" class="btn rounded bg-accent px-3.5 py-1.5 text-sm font-medium text-canvas hover:bg-cyan-400">Download Build</a>
             </li>
             <li class="flex items-center justify-between gap-4 py-3">
-              <span class="rounded-badge border border-line px-2 py-0.5 font-mono text-xs text-muted">PC</span>
-              <a href="https://cdn.discordapp.com/attachments/1512604950369402880/1578501116541538344/CCWindows.7z?ex=6b1515f9&amp;is=6b13c479&amp;hm=8dbb964f96eae8f60bb3e0ebd811eb88385bfdc6de55e57fee06bc0e308ec0f4&amp;" rel="noopener noreferrer" aria-label="Download 2019 Build for PC" class="rounded bg-accent px-3.5 py-1.5 text-sm font-medium text-canvas hover:bg-cyan-400">Download Build</a>
+              <span class="inline-flex items-center gap-1.5 rounded-badge border border-line px-2 py-0.5 font-mono text-xs text-muted"><svg class="h-4 w-4" style="color:#132ED1" aria-hidden="true"><use href="#crew"/></svg>PC</span>
+              <a href="https://cdn.discordapp.com/attachments/1512604950369402880/1578501116541538344/CCWindows.7z?ex=6b1515f9&amp;is=6b13c479&amp;hm=8dbb964f96eae8f60bb3e0ebd811eb88385bfdc6de55e57fee06bc0e308ec0f4&amp;" rel="noopener noreferrer" aria-label="Download 2019 Build for PC" class="btn rounded bg-accent px-3.5 py-1.5 text-sm font-medium text-canvas hover:bg-cyan-400">Download Build</a>
             </li>
             <li class="flex items-center justify-between gap-4 py-3">
-              <span class="rounded-badge border border-line px-2 py-0.5 font-mono text-xs text-muted">Linux</span>
-              <a href="https://cdn.discordapp.com/attachments/1512604950369402880/1578501116293816350/CCLinux.7z?ex=6b1515f9&amp;is=6b13c479&amp;hm=0cb33a4b1096bbbbab7f2a98d4715089c4f28ef9c29fe94a3f868282518a6201&amp;" rel="noopener noreferrer" aria-label="Download 2019 Build for Linux" class="rounded bg-accent px-3.5 py-1.5 text-sm font-medium text-canvas hover:bg-cyan-400">Download Build</a>
+              <span class="inline-flex items-center gap-1.5 rounded-badge border border-line px-2 py-0.5 font-mono text-xs text-muted"><svg class="h-4 w-4" style="color:#F5F557" aria-hidden="true"><use href="#crew"/></svg>Linux</span>
+              <a href="https://cdn.discordapp.com/attachments/1512604950369402880/1578501116293816350/CCLinux.7z?ex=6b1515f9&amp;is=6b13c479&amp;hm=0cb33a4b1096bbbbab7f2a98d4715089c4f28ef9c29fe94a3f868282518a6201&amp;" rel="noopener noreferrer" aria-label="Download 2019 Build for Linux" class="btn rounded bg-accent px-3.5 py-1.5 text-sm font-medium text-canvas hover:bg-cyan-400">Download Build</a>
             </li>
           </ul>
         </article>
@@ -258,12 +270,12 @@
         </div>
 
         <div class="grid gap-1 py-4 sm:grid-cols-[10rem_1fr] sm:gap-6">
-        <dt class="font-mono text-sm text-muted">Community</dt>
-        <dd class="text-sm leading-relaxed">
-          Updates, bug reports, and new build requests are handled on the
-          <a href="https://discord.gg/K6GKVwxb5S" target="_blank" rel="noopener noreferrer" class="rounded underline">Classic Crew Discord</a>.
-        </dd>
-      </div>
+          <dt class="font-mono text-sm text-muted">Community</dt>
+          <dd class="text-sm leading-relaxed">
+            Updates, bug reports, and new build requests are handled on the <a href="https://discord.gg/K6GKVwxb5S" target="_blank" rel="noopener noreferrer" class="rounded underline">Classic Crew Discord</a>.
+          </dd>
+        </div>
+
       </dl>
     </section>
 
