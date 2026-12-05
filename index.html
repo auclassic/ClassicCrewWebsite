@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Classic Crew</title>
+  <meta name="description" content="Relive the past with legacy Among Us builds from 2020 and 2019.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="icon" type="image/png" href="favicon.png">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            base:    '#0B0D10',
+            surface: '#13171D',
+            line:    '#232A34',
+            ink:     '#F3F5F8',
+            muted:   '#8E98A8',
+            accent:  '#06B6D4',
+          },
+          fontFamily: {
+            sans: ['"IBM Plex Sans"', 'system-ui', 'sans-serif'],
+            mono: ['"JetBrains Mono"', 'ui-monospace', 'monospace'],
+          },
+          letterSpacing: {
+            heading: '-0.02em',
+          },
+          borderRadius: {
+            badge: '2px',
+            DEFAULT: '4px',
+          },
+        },
+      },
+    }
+  </script>
+
+  <style>
+    :focus-visible { outline: 2px solid #06B6D4; outline-offset: 2px; }
+  </style>
+</head>
+
+<body class="bg-base text-ink font-sans antialiased">
+  <div class="mx-auto max-w-3xl px-5 sm:px-6">
+
+    <!-- ========== HEADER ========== -->
+    <header class="border-b border-line pt-8 pb-10 sm:pt-10 sm:pb-12">
+      <div class="flex items-baseline justify-between">
+        <a href="/" class="flex items-center gap-2.5 rounded text-lg font-semibold tracking-heading text-ink">
+        <img src="logo.png" alt="" width="28" height="28" class="h-7 w-7">
+        Classic Crew
+        </a>
+        <nav aria-label="Primary" class="flex gap-5 font-mono text-sm text-muted">
+          <a href="#releases" class="rounded hover:text-ink">Archive</a>
+          <a href="#notes" class="rounded hover:text-ink">Notes</a>
+        </nav>
+      </div>
+
+      <h1 class="mt-12 max-w-xl text-2xl font-semibold leading-snug tracking-heading sm:text-3xl">
+        Relive the past with legacy Among Us builds from 2020 and 2019.
+      </h1>
+
+      <p class="mt-4 font-mono text-sm text-muted">
+        2 builds hosted · 2020, 2019
+      </p>
+    </header>
+
+        <!-- ========== BUILD DIRECTORY ========== -->
+    <main id="releases" class="py-10 sm:py-12">
+      <div class="flex items-baseline justify-between">
+        <h2 class="font-mono text-xs uppercase tracking-wider text-muted">Releases</h2>
+        <p class="font-mono text-xs text-muted">2 entries</p>
+      </div>
+
+      <div class="mt-4 divide-y divide-line rounded border border-line bg-surface">
+
+        <!-- ===== 2020 Build ===== -->
+        <article aria-labelledby="build-2020" class="p-5 sm:p-6">
+          <div class="flex flex-wrap items-baseline gap-x-3 gap-y-1">
+            <h3 id="build-2020" class="text-xl font-semibold tracking-heading">2020 Build</h3>
+            <span class="rounded-badge border border-accent px-1.5 py-0.5 font-mono text-xs text-accent">2020</span>
+            <span class="font-mono text-xs text-muted">Latest archived</span>
+          </div>
+          <p class="mt-2 font-mono text-xs text-muted">Release year: 2020</p>
+
+          <p class="mt-6 font-mono text-xs uppercase tracking-wider text-muted">Supported Platforms</p>
+          <ul class="mt-2 divide-y divide-line border-y border-line">
+            <li class="flex items-center justify-between gap-4 py-3">
+              <span class="rounded-badge border border-line px-2 py-0.5 font-mono text-xs text-muted">Android</span>
+              <a href="#" aria-label="Download 2020 Build for Android"
+                 class="rounded bg-accent px-3.5 py-1.5 text-sm font-medium text-base hover:bg-cyan-400">
+                Download Build
+              </a>
+            </li>
+            <li class="flex items-center justify-between gap-4 py-3">
+              <span class="rounded-badge border border-line px-2 py-0.5 font-mono text-xs text-muted">PC</span>
+              <a href="#" aria-label="Download 2020 Build for PC"
+                 class="rounded bg-accent px-3.5 py-1.5 text-sm font-medium text-base hover:bg-cyan-400">
+                Download Build
+              </a>
+            </li>
+            <li class="flex items-center justify-between gap-4 py-3">
+              <span class="rounded-badge border border-line px-2 py-0.5 font-mono text-xs text-muted">iOS</span>
+              <a href="#" aria-label="Download 2020 Build for iOS"
+                 class="rounded bg-accent px-3.5 py-1.5 text-sm font-medium text-base hover:bg-cyan-400">
+                Download Build
+              </a>
+            </li>
+          </ul>
+        </article>
+
+        <!-- ===== 2019 Build ===== -->
+        <article aria-labelledby="build-2019" class="p-5 sm:p-6">
+          <div class="flex flex-wrap items-baseline gap-x-3 gap-y-1">
+            <h3 id="build-2019" class="text-xl font-semibold tracking-heading">2019 Build</h3>
+            <span class="rounded-badge border border-line px-1.5 py-0.5 font-mono text-xs text-muted">2019</span>
+          </div>
+          <p class="mt-2 font-mono text-xs text-muted">Release year: 2019</p>
+
+          <p class="mt-6 font-mono text-xs uppercase tracking-wider text-muted">Supported Platforms</p>
+          <ul class="mt-2 divide-y divide-line border-y border-line">
+            <li class="flex items-center justify-between gap-4 py-3">
+              <span class="rounded-badge border border-line px-2 py-0.5 font-mono text-xs text-muted">Android</span>
+              <a href="#" aria-label="Download 2019 Build for Android"
+                 class="rounded bg-accent px-3.5 py-1.5 text-sm font-medium text-base hover:bg-cyan-400">
+                Download Build
+              </a>
+            </li>
+            <li class="flex items-center justify-between gap-4 py-3">
+              <span class="rounded-badge border border-line px-2 py-0.5 font-mono text-xs text-muted">PC</span>
+              <a href="#" aria-label="Download 2019 Build for PC"
+                 class="rounded bg-accent px-3.5 py-1.5 text-sm font-medium text-base hover:bg-cyan-400">
+                Download Build
+              </a>
+            </li>
+            <li class="flex items-center justify-between gap-4 py-3">
+              <span class="rounded-badge border border-line px-2 py-0.5 font-mono text-xs text-muted">Linux</span>
+              <a href="#" aria-label="Download 2019 Build for Linux"
+                 class="rounded bg-accent px-3.5 py-1.5 text-sm font-medium text-base hover:bg-cyan-400">
+                Download Build
+              </a>
+            </li>
+          </ul>
+        </article>
+
+      </div>
+    </main>
+   
+        <!-- ========== ARCHIVE NOTES ========== -->
+    <section id="notes" aria-labelledby="notes-heading" class="border-t border-line py-10 sm:py-12">
+      <h2 id="notes-heading" class="font-mono text-xs uppercase tracking-wider text-muted">Archive Notes</h2>
+
+      <dl class="mt-4 divide-y divide-line border-y border-line">
+
+        <div class="grid gap-1 py-4 sm:grid-cols-[10rem_1fr] sm:gap-6">
+          <dt class="font-mono text-sm text-muted">Supported Platforms</dt>
+          <dd class="text-sm leading-relaxed">
+            2020 Build: Android, PC, iOS.<br>
+            2019 Build: Android, PC, Linux.
+          </dd>
+        </div>
+
+        <div class="grid gap-1 py-4 sm:grid-cols-[10rem_1fr] sm:gap-6">
+          <dt class="font-mono text-sm text-muted">Installation</dt>
+          <dd class="text-sm leading-relaxed">
+            <ol class="list-decimal space-y-1 pl-5 marker:font-mono marker:text-muted">
+              <li>Download the build for your platform.</li>
+              <li>Install it using your system's standard method for apps from outside an official store.</li>
+              <li>Launch the build and confirm it starts before deleting the download.</li>
+            </ol>
+          </dd>
+        </div>
+
+        <div class="grid gap-1 py-4 sm:grid-cols-[10rem_1fr] sm:gap-6">
+          <dt class="font-mono text-sm text-muted">Compatibility</dt>
+          <dd class="text-sm leading-relaxed">
+            These builds were made for older operating system versions. Some may not install or run on current releases.
+          </dd>
+        </div>
+
+        <div class="grid gap-1 py-4 sm:grid-cols-[10rem_1fr] sm:gap-6">
+          <dt class="font-mono text-sm text-muted">Online Play</dt>
+          <dd class="text-sm leading-relaxed">
+            Legacy builds are not compatible with current official servers.
+          </dd>
+        </div>
+
+        <div class="grid gap-1 py-4 sm:grid-cols-[10rem_1fr] sm:gap-6">
+          <dt class="font-mono text-sm text-muted">Purpose</dt>
+          <dd class="text-sm leading-relaxed">
+            Builds are hosted for preservation and reference.
+          </dd>
+        </div>
+
+      </dl>
+    </section>
+
+    <!-- ========== FOOTER ========== -->
+    <footer class="border-t border-line py-8 sm:py-10">
+      <p class="font-mono text-xs text-muted">Classic Crew · Relive the past with legacy Among Us builds from 2020 and 2019. </p>
+      <p class="mt-3 max-w-xl text-xs leading-relaxed text-muted">
+        Classic Crew is an independent project. It is not affiliated with, endorsed by, or sponsored by Innersloth. Among Us is a trademark of Innersloth LLC.
+      </p>
+    </footer>
+  </div>
+</body>
+</html>
