@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -102,6 +101,7 @@
     .mt-4 { margin-top: 1rem; }
     .mt-3 { margin-top: 0.75rem; }
     .mt-2 { margin-top: 0.5rem; }
+    .mt-1 { margin-top: 0.25rem; }
 
     .flex { display: flex; }
     .inline-flex { display: inline-flex; }
@@ -118,6 +118,7 @@
     .gap-x-3 { column-gap: 0.75rem; }
     .gap-y-1 { row-gap: 0.25rem; }
     .space-y-1 > :not([hidden]) ~ :not([hidden]) { margin-top: 0.25rem; }
+    .space-y-4 > :not([hidden]) ~ :not([hidden]) { margin-top: 1rem; }
     .h-4 { height: 1rem; }
     .w-4 { width: 1rem; }
     .h-7 { height: 1.75rem; }
@@ -163,6 +164,17 @@
     .marker\:font-mono li::marker { font-family: "JetBrains Mono", ui-monospace, monospace; }
     .marker\:text-muted li::marker { color: #8E98A8; }
 
+    /* Snow: outside any media query so it works on every screen size */
+    #snow {
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      z-index: 0;
+    }
+    body > .mx-auto { position: relative; z-index: 1; }
+
     @media (min-width: 640px) {
       .sm\:px-6 { padding-left: 1.5rem; padding-right: 1.5rem; }
       .sm\:pt-10 { padding-top: 2.5rem; }
@@ -173,81 +185,13 @@
       .sm\:text-3xl { font-size: 1.875rem; line-height: 2.25rem; }
       .sm\:grid-cols-\[10rem_1fr\] { grid-template-columns: 10rem 1fr; }
       .sm\:gap-6 { gap: 1.5rem; }
-
-      #snow {
-        position: fixed;
-        inset: 0;
-        width: 100%;
-        height: 100%;
-        pointer-events: none;
-        z-index: 0;
-      }
-      body > .mx-auto { position: relative; z-index: 1; }
     }
   </style>
 </head>
 
-<script>
-(() => {
-  if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-
-  const canvas = document.getElementById("snow");
-  const ctx = canvas.getContext("2d");
-  const COUNT = 70;            // number of circles
-  const COLOR = "14, 116, 144"; // dark cyan (RGB), matches your #0E7490
-  let w, h, flakes;
-
-  function resize() {
-    const dpr = window.devicePixelRatio || 1;
-    w = window.innerWidth;
-    h = window.innerHeight;
-    canvas.width = w * dpr;
-    canvas.height = h * dpr;
-    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-  }
-
-  function makeFlake(randomY) {
-    return {
-      x: Math.random() * w,
-      y: randomY ? Math.random() * h : -10,
-      r: 1.5 + Math.random() * 4,        // radius
-      speed: 0.3 + Math.random() * 0.9,  // fall speed
-      sway: 10 + Math.random() * 25,     // sideways range
-      phase: Math.random() * Math.PI * 2,
-      alpha: 0.25 + Math.random() * 0.45
-    };
-  }
-
-  function init() {
-    resize();
-    flakes = Array.from({ length: COUNT }, () => makeFlake(true));
-  }
-
-  let t = 0;
-  function draw() {
-    t += 0.01;
-    ctx.clearRect(0, 0, w, h);
-    for (const f of flakes) {
-      f.y += f.speed;
-      const x = f.x + Math.sin(t * f.speed + f.phase) * f.sway;
-      if (f.y > h + 10) Object.assign(f, makeFlake(false), { x: Math.random() * w });
-      ctx.beginPath();
-      ctx.arc(x, f.y, f.r, 0, Math.PI * 2);
-      ctx.fillStyle = `rgba(${COLOR}, ${f.alpha})`;
-      ctx.fill();
-    }
-    requestAnimationFrame(draw);
-  }
-
-  window.addEventListener("resize", resize);
-  init();
-  draw();
-})();
-</script>
-  
 <body class="bg-canvas text-ink font-sans antialiased">
   <canvas id="snow" aria-hidden="true"></canvas>
-  
+
   <svg width="0" height="0" style="position:absolute" aria-hidden="true">
     <symbol id="crew" viewBox="0 0 24 24">
       <rect x="2.5" y="9.5" width="4.5" height="8" rx="1.6" fill="currentColor" opacity=".72"/>
@@ -538,16 +482,62 @@
       </p>
     </footer>
 
-
-    <footer class="border-t border-line py-8 sm:py-10">
-      <p class="font-mono text-xs text-muted">Classic Crew · Relive the Past</p>
-      <p class="mt-3 max-w-xl text-xs leading-relaxed text-muted">
-        Classic Crew is an independent project. It is not affiliated with,
-        endorsed by, or sponsored by Innersloth. Among Us is a trademark
-        of Innersloth LLC.
-      </p>
-    </footer>
-
   </div>
+
+  <!-- Snow script: must come after the canvas, at the end of body -->
+  <script>
+  (() => {
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+
+    const canvas = document.getElementById("snow");
+    if (!canvas) return;
+    const ctx = canvas.getContext("2d");
+    const COUNT = 70;              // number of circles
+    const COLOR = "14, 116, 144";  // dark cyan (RGB)
+    let w, h, flakes;
+
+    function resize() {
+      const dpr = window.devicePixelRatio || 1;
+      w = window.innerWidth;
+      h = window.innerHeight;
+      canvas.width = w * dpr;
+      canvas.height = h * dpr;
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    }
+
+    function makeFlake(randomY) {
+      return {
+        x: Math.random() * w,
+        y: randomY ? Math.random() * h : -10,
+        r: 1.5 + Math.random() * 4,
+        speed: 0.3 + Math.random() * 0.9,
+        sway: 10 + Math.random() * 25,
+        phase: Math.random() * Math.PI * 2,
+        alpha: 0.35 + Math.random() * 0.45
+      };
+    }
+
+    let t = 0;
+    function draw() {
+      t += 0.01;
+      ctx.clearRect(0, 0, w, h);
+      for (const f of flakes) {
+        f.y += f.speed;
+        const x = f.x + Math.sin(t * f.speed + f.phase) * f.sway;
+        if (f.y > h + 10) Object.assign(f, makeFlake(false));
+        ctx.beginPath();
+        ctx.arc(x, f.y, f.r, 0, Math.PI * 2);
+        ctx.fillStyle = `rgba(${COLOR}, ${f.alpha})`;
+        ctx.fill();
+      }
+      requestAnimationFrame(draw);
+    }
+
+    window.addEventListener("resize", resize);
+    resize();
+    flakes = Array.from({ length: COUNT }, () => makeFlake(true));
+    draw();
+  })();
+  </script>
 </body>
 </html>
