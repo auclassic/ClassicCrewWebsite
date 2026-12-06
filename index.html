@@ -29,6 +29,42 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "Classic Crew",
+        "alternateName": "Classic Crew Launcher",
+        "url": "https://amongusclassic.xyz",
+        "image": "https://amongusclassic.xyz/assets/logo.png",
+        "applicationCategory": "GameApplication",
+        "operatingSystem": "Windows, Linux, Android, iOS",
+        "description": "Classic Crew is an independent legacy build archive and custom Impostor multiplayer server for playing 2019 and 2020 builds of Among Us. It is an original preservation project and is not affiliated with Innersloth or other fan projects such as Classic Us.",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Is Classic Crew the same as Classic Us?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Classic Crew is a completely separate, independent project focused on preserving authentic 2019 and 2020 builds of Among Us running on custom Impostor server code. It is not affiliated with Classic Us or any other fan recreations."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+
   <style>
     *, ::before, ::after { box-sizing: border-box; border-width: 0; border-style: solid; border-color: #232A34; }
     html { line-height: 1.5; -webkit-text-size-adjust: 100%; font-family: "IBM Plex Sans", system-ui, sans-serif; }
@@ -412,6 +448,26 @@
 
       </dl>
     </section>
+
+    <section id="faq" class="border-t border-line py-8 sm:py-10">
+      <h2 class="text-xl font-semibold tracking-heading text-ink">FAQ</h2>
+      <div class="mt-4 space-y-4">
+        <div>
+          <h3 class="text-sm font-medium text-ink">Is Classic Crew affiliated with Classic Us?</h3>
+          <p class="mt-1 text-sm leading-relaxed text-muted">
+            No. Classic Crew is a completely separate, independent preservation project hosted at amongusclassic.xyz. We provide archived 2019 and 2020 builds paired with our own custom Impostor multiplayer server, and we are not connected to Classic Us or other fan-made remakes.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <footer class="border-t border-line py-8 text-xs leading-relaxed text-muted">
+      <p class="font-medium text-ink">Classic Crew · Relive the Past</p>
+      <p class="mt-2">
+        Classic Crew is an independent project and is not affiliated with, endorsed by, or sponsored by Innersloth, nor is it associated with other fan projects such as Classic Us. Among Us is a trademark of Innersloth LLC.
+      </p>
+    </footer>
+
 
     <footer class="border-t border-line py-8 sm:py-10">
       <p class="font-mono text-xs text-muted">Classic Crew · Relive the Past</p>
