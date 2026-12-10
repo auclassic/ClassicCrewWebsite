@@ -3,30 +3,26 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-
   <title>Classic Crew - Play as if it were 2020</title>
-  <meta name="description" content="Relive classic AU from 2020 with Classic Crew. Download the PC launcher or standalone Android and iOS games.">
+  <meta name="description" content="Relive classic AU from 2020 with Classic Crew. Play in your browser, or download the PC launcher or standalone Android and iOS games.">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://amongusclassic.xyz">
-
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Classic Crew">
   <meta property="og:url" content="https://amongusclassic.xyz">
   <meta property="og:title" content="Classic Crew - Relive the simpler days of AU">
-  <meta property="og:description" content="Relive classic AU from 2020. Download the PC launcher or standalone Android and iOS games.">
+  <meta property="og:description" content="Relive classic AU from 2020. Play in your browser, or download the PC launcher or standalone Android and iOS games.">
   <meta property="og:image" content="https://amongusclassic.xyz/assets/logo.png">
-
   <meta name="twitter:card" content="summary">
   <meta name="twitter:url" content="https://amongusclassic.xyz">
   <meta name="twitter:title" content="Classic Crew - Relive the simpler days of AU">
-  <meta name="twitter:description" content="Relive classic AU from 2020. Download the PC launcher or standalone Android and iOS games.">
+  <meta name="twitter:description" content="Relive classic AU from 2020. Play in your browser, or download the PC launcher or standalone Android and iOS games.">
   <meta name="twitter:image" content="https://amongusclassic.xyz/assets/logo.png">
-
   <link rel="icon" type="image/png" href="assets/favicon.png">
   <meta name="theme-color" content="#06B6D4">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Epilogue:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
 
   <script type="application/ld+json">
   {
@@ -41,46 +37,35 @@
         "applicationCategory": "GameApplication",
         "operatingSystem": "Windows, Linux, Android, iOS",
         "description": "Classic Crew is an independent legacy build archive and custom Impostor multiplayer server for playing 2020 builds of Among Us. It is an original preservation project and is not affiliated with Innersloth or other fan projects such as Classic Us.",
-        "offers": {
-          "@type": "Offer",
-          "price": "0",
-          "priceCurrency": "USD"
-        }
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
       },
       {
         "@type": "FAQPage",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "Is Classic Crew the same as Classic Us?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "No. Classic Crew is a completely separate, independent project focused on preserving authentic 2020 builds of Among Us running on custom Impostor server code. It is not affiliated with Classic Us or any other fan recreations."
-            }
+        "mainEntity": [{
+          "@type": "Question",
+          "name": "Is Classic Crew the same as Classic Us?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Classic Crew is a completely separate, independent project focused on preserving authentic 2020 builds of Among Us running on custom Impostor server code. It is not affiliated with Classic Us or any other fan recreations."
           }
-        ]
+        }]
       }
     ]
   }
   </script>
 
   <style>
-    *, ::before, ::after { box-sizing: border-box; border-width: 0; border-style: solid; border-color: #232A34; }
-    html { line-height: 1.5; -webkit-text-size-adjust: 100%; font-family: "Inter Tight", system-ui, sans-serif; }
-    body { font-weight: 300; margin: 0; background-color: #0B0D10; color: #F3F5F8; -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; }
+    *, *::before, *::after { box-sizing: border-box; border-width: 0; border-style: solid; border-color: #232A34; }
+    html { line-height: 1.5; -webkit-text-size-adjust: 100%; font-family: "Epilogue", system-ui, sans-serif; scroll-behavior: smooth; scroll-padding-top: 1rem; }
+    body { margin: 0; background: #0B0D10; color: #F3F5F8; font-weight: 300; -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; }
     h1, h2, h3, p, dl, dd, ul, ol { margin: 0; }
     ul, ol { list-style: none; padding: 0; }
-    a { color: inherit; text-decoration: inherit; }
+    a { color: inherit; text-decoration: none; }
     img { display: block; max-width: 100%; }
     :focus-visible { outline: 2px solid #06B6D4; outline-offset: 2px; }
-
     .hazard { height: 6px; background: repeating-linear-gradient(-45deg, #F5F557 0 8px, #0B0D10 8px 16px); }
-    .btn { box-shadow: 0 2px 0 #0E7490; }
-    .btn:active { transform: translateY(2px); box-shadow: none; }
-    .underline { text-decoration: underline; text-underline-offset: 3px; }
-
     .mx-auto { margin-left: auto; margin-right: auto; }
-    .max-w-3xl { max-width: 48rem; }
+    .max-w-3xl { max-width: 68rem; }
     .max-w-xl { max-width: 36rem; }
     .px-5 { padding-left: 1.25rem; padding-right: 1.25rem; }
     .pt-8 { padding-top: 2rem; }
@@ -88,21 +73,20 @@
     .py-8 { padding-top: 2rem; padding-bottom: 2rem; }
     .py-10 { padding-top: 2.5rem; padding-bottom: 2.5rem; }
     .py-4 { padding-top: 1rem; padding-bottom: 1rem; }
-    .py-3 { padding-top: 0.75rem; padding-bottom: 0.75rem; }
+    .py-3 { padding-top: .75rem; padding-bottom: .75rem; }
     .p-5 { padding: 1.25rem; }
-    .px-3\.5 { padding-left: 0.875rem; padding-right: 0.875rem; }
-    .py-1\.5 { padding-top: 0.375rem; padding-bottom: 0.375rem; }
-    .px-2 { padding-left: 0.5rem; padding-right: 0.5rem; }
-    .px-1\.5 { padding-left: 0.375rem; padding-right: 0.375rem; }
-    .py-0\.5 { padding-top: 0.125rem; padding-bottom: 0.125rem; }
+    .px-3\.5 { padding-left: .875rem; padding-right: .875rem; }
+    .py-1\.5 { padding-top: .375rem; padding-bottom: .375rem; }
+    .px-2 { padding-left: .5rem; padding-right: .5rem; }
+    .px-1\.5 { padding-left: .375rem; padding-right: .375rem; }
+    .py-0\.5 { padding-top: .125rem; padding-bottom: .125rem; }
     .pl-5 { padding-left: 1.25rem; }
     .mt-12 { margin-top: 3rem; }
     .mt-6 { margin-top: 1.5rem; }
     .mt-4 { margin-top: 1rem; }
-    .mt-3 { margin-top: 0.75rem; }
-    .mt-2 { margin-top: 0.5rem; }
-    .mt-1 { margin-top: 0.25rem; }
-
+    .mt-3 { margin-top: .75rem; }
+    .mt-2 { margin-top: .5rem; }
+    .mt-1 { margin-top: .25rem; }
     .flex { display: flex; }
     .inline-flex { display: inline-flex; }
     .grid { display: grid; }
@@ -110,35 +94,32 @@
     .items-center { align-items: center; }
     .items-baseline { align-items: baseline; }
     .justify-between { justify-content: space-between; }
-    .gap-1 { gap: 0.25rem; }
-    .gap-1\.5 { gap: 0.375rem; }
-    .gap-2\.5 { gap: 0.625rem; }
+    .gap-1 { gap: .25rem; }
+    .gap-1\.5 { gap: .375rem; }
+    .gap-2\.5 { gap: .625rem; }
     .gap-4 { gap: 1rem; }
     .gap-5 { gap: 1.25rem; }
-    .gap-x-3 { column-gap: 0.75rem; }
-    .gap-y-1 { row-gap: 0.25rem; }
-    .space-y-1 > :not([hidden]) ~ :not([hidden]) { margin-top: 0.25rem; }
+    .gap-x-3 { column-gap: .75rem; }
+    .gap-y-1 { row-gap: .25rem; }
+    .space-y-1 > :not([hidden]) ~ :not([hidden]) { margin-top: .25rem; }
     .space-y-4 > :not([hidden]) ~ :not([hidden]) { margin-top: 1rem; }
     .h-4 { height: 1rem; }
     .w-4 { width: 1rem; }
     .h-7 { height: 1.75rem; }
     .w-7 { width: 1.75rem; }
-
-    .bg-canvas { background-color: #0B0D10; }
-    .bg-surface { background-color: #13171D; }
-    .bg-accent { background-color: #06B6D4; }
-    .hover\:bg-cyan-400:hover { background-color: #22d3ee; }
-
+    .bg-canvas { background: #0B0D10; }
+    .bg-surface { background: #13171D; }
+    .bg-accent { background: #06B6D4; }
+    .hover\:bg-cyan-400:hover { background: #22d3ee; }
     .text-ink { color: #F3F5F8; }
     .text-muted { color: #8E98A8; }
     .text-accent { color: #06B6D4; }
     .text-canvas { color: #0B0D10; }
     .hover\:text-ink:hover { color: #F3F5F8; }
-
-    .font-sans, .font-mono { font-family: "Inter Tight", system-ui, sans-serif; }
+    .font-sans, .font-mono { font-family: "Epilogue", system-ui, sans-serif; }
     code.font-mono { font-family: ui-monospace, Consolas, monospace; }
-    .text-xs { font-size: 0.75rem; line-height: 1rem; }
-    .text-sm { font-size: 0.875rem; line-height: 1.25rem; }
+    .text-xs { font-size: .75rem; line-height: 1rem; }
+    .text-sm { font-size: .875rem; line-height: 1.25rem; }
     .text-lg { font-size: 1.125rem; line-height: 1.75rem; }
     .text-xl { font-size: 1.25rem; line-height: 1.75rem; }
     .text-2xl { font-size: 1.5rem; line-height: 2rem; }
@@ -147,9 +128,8 @@
     .uppercase { text-transform: uppercase; }
     .leading-snug { line-height: 1.375; }
     .leading-relaxed { line-height: 1.625; }
-    .tracking-heading { letter-spacing: -0.02em; }
-    .tracking-wider { letter-spacing: 0.05em; }
-
+    .tracking-heading { letter-spacing: -.02em; }
+    .tracking-wider { letter-spacing: .05em; }
     .border { border-width: 1px; }
     .border-t { border-top-width: 1px; }
     .border-b { border-bottom-width: 1px; }
@@ -159,20 +139,75 @@
     .divide-y > :not([hidden]) ~ :not([hidden]) { border-top-width: 1px; border-color: #232A34; }
     .rounded { border-radius: 4px; }
     .rounded-badge { border-radius: 2px; }
-
     .list-decimal { list-style-type: decimal; }
-    .marker\:font-mono li::marker { font-family: "Inter Tight", system-ui, sans-serif; }
+    .marker\:font-mono li::marker { font-family: "Epilogue", system-ui, sans-serif; }
     .marker\:text-muted li::marker { color: #8E98A8; }
-
-    #snow {
-      position: fixed;
-      inset: 0;
-      width: 100%;
-      height: 100%;
-      pointer-events: none;
-      z-index: 0;
-    }
+    #snow { position: fixed; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 0; }
     body > .mx-auto { position: relative; z-index: 1; }
+    h1.text-2xl, h2.text-xl, h3.text-xl, header a.text-lg { font-family: "Epilogue", sans-serif; font-weight: 700; letter-spacing: -.01em; }
+    h1.text-2xl { font-size: 1.75rem; line-height: 1.15; }
+    header.pt-8 { padding-top: 1rem; padding-bottom: 1.25rem; }
+    header .mt-12 { margin-top: 1.25rem; }
+    header .mt-4 { margin-top: .25rem; }
+    main.py-10, #notes.py-10, #faq, footer { padding-top: 1.25rem; padding-bottom: 1.25rem; }
+    main .p-5 { padding: .875rem 1rem; }
+    main .mt-6 { margin-top: .75rem; }
+    main .mt-4 { margin-top: .5rem; }
+    main .py-3 { padding-top: .4rem; padding-bottom: .4rem; }
+    main .py-1\.5 { padding-top: .2rem; padding-bottom: .2rem; }
+    #notes .py-4 { padding-top: .6rem; padding-bottom: .6rem; }
+    summary { cursor: pointer; padding: .15rem 0; }
+    details ol, details > p { margin-bottom: .5rem; }
+    main > div.glow {
+      position: relative;
+      border-color: rgba(6, 182, 212, .55);
+      background-image: radial-gradient(ellipse at 50% 42%, rgba(6, 182, 212, .10), transparent 72%);
+      box-shadow: 0 8px 28px rgba(6, 182, 212, .12), inset 0 0 24px rgba(6, 182, 212, .035);
+    }
+    header a.text-lg { white-space: nowrap; }
+    .help { display: inline-block; margin-top: .5rem; font-size: .8rem; color: #06B6D4; text-decoration: underline; text-underline-offset: 3px; }
+    #install, #play, #trailer { scroll-margin-top: 1rem; }
+
+    /* Browser play card */
+    #play { padding-top: 1.25rem; }
+    .play-card {
+      position: relative;
+      overflow: hidden;
+      border: 1px solid rgba(6, 182, 212, .48);
+      border-radius: 8px;
+      padding: 1.5rem 1.25rem;
+      background: radial-gradient(ellipse 72% 95% at 50% 42%, rgba(6, 182, 212, .13) 0%, rgba(6, 182, 212, .035) 48%, transparent 78%), #13171D;
+      box-shadow: 0 10px 34px rgba(0, 0, 0, .22), 0 0 26px rgba(6, 182, 212, .10);
+    }
+    .play-inner { display: flex; flex-direction: column; gap: 1.25rem; }
+    .play-eyebrow { display: inline-flex; align-items: center; gap: .4rem; font-size: .75rem; text-transform: uppercase; letter-spacing: .08em; color: #06B6D4; font-weight: 600; }
+    .play-dot { width: .5rem; height: .5rem; border-radius: 50%; background: #50EF39; animation: pulse 2s infinite; }
+    @keyframes pulse { 0% { box-shadow: 0 0 0 0 rgba(80,239,57,.6); } 70% { box-shadow: 0 0 0 8px rgba(80,239,57,0); } 100% { box-shadow: 0 0 0 0 rgba(80,239,57,0); } }
+    .play-title { max-width: 30rem; margin-top: .5rem; font-size: 2rem; line-height: 1.05; font-weight: 800; letter-spacing: -.04em; text-transform: uppercase; }
+    .golden-age { color: #F5C451; background: linear-gradient(105deg, #FFE9A3 0%, #F5C451 32%, #D99A24 68%, #FFE7A0 100%); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; text-shadow: none; }
+    .play-subtitle { margin-top: .5rem; color: #F3F5F8; font-size: 1.1rem; line-height: 1.4; font-weight: 600; }
+    .play-description { max-width: 34rem; margin-top: .5rem; color: #8E98A8; font-size: .95rem; line-height: 1.6; }
+    .play-points { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: .875rem; }
+    .play-points li { padding: .2rem .5rem; border: 1px solid #232A34; border-radius: 2px; background: rgba(11,13,16,.6); color: #F3F5F8; font-size: .75rem; }
+    .play-btn { display: inline-flex; align-items: center; justify-content: center; gap: .6rem; padding: .9rem 1.75rem; border-radius: 6px; background: #06B6D4; color: #0B0D10; font-size: 1.125rem; font-weight: 700; white-space: nowrap; box-shadow: 0 4px 0 #0E7490; transition: background .15s, transform .15s; }
+    .play-btn:hover { background: #22d3ee; }
+    .play-btn:active { transform: translateY(4px); box-shadow: none; }
+    .play-btn svg { width: 1.25rem; height: 1.25rem; }
+    .play-note { margin-top: .5rem; color: #8E98A8; font-size: .75rem; text-align: center; }
+    .devices { margin-top: 1.5rem; padding-top: 1.25rem; border-top: 1px solid rgba(6,182,212,.3); }
+    .devices-title { font-size: 1.25rem; font-weight: 700; letter-spacing: -.01em; text-align: center; }
+    .devices-title span { color: #06B6D4; }
+    .devices-sub { margin-top: .25rem; color: #8E98A8; font-size: .85rem; text-align: center; }
+    .devices-tip { display: flex; align-items: flex-start; gap: .5rem; max-width: 32rem; margin: .875rem auto 0; padding: .6rem .8rem; border: 1px solid rgba(6,182,212,.35); border-left: 3px solid #06B6D4; border-radius: 4px; background: rgba(6,182,212,.07); color: #F3F5F8; font-size: .8rem; line-height: 1.5; }
+    .devices-tip b { color: #06B6D4; font-weight: 700; white-space: nowrap; }
+    .device-list { display: grid; grid-template-columns: repeat(3, 1fr); gap: .625rem; margin-top: 1rem; }
+    .device { display: flex; flex-direction: column; align-items: center; gap: .5rem; padding: 1rem .5rem; border: 1px solid #232A34; border-radius: 6px; background: rgba(11,13,16,.55); text-align: center; }
+    .device svg { width: 2.25rem; height: 2.25rem; color: #06B6D4; }
+    .device b { font-size: 1rem; font-weight: 700; }
+    .device small { color: #50EF39; font-size: .7rem; font-weight: 600; text-transform: uppercase; letter-spacing: .06em; }
+    .btn { box-shadow: 0 2px 0 #0E7490; }
+    .btn:active { transform: translateY(2px); box-shadow: none; }
+    .underline { text-decoration: underline; text-underline-offset: 3px; }
 
     @media (min-width: 640px) {
       .sm\:px-6 { padding-left: 1.5rem; padding-right: 1.5rem; }
@@ -185,44 +220,33 @@
       .sm\:grid-cols-\[10rem_1fr\] { grid-template-columns: 10rem 1fr; }
       .sm\:gap-6 { gap: 1.5rem; }
     }
-
-    h1.text-2xl, h2.text-xl, h3.text-xl, header a.text-lg {
-      font-family: "Inter Tight", sans-serif;
-      font-weight: 700;
-      letter-spacing: -0.01em;
+    @media (min-width: 700px) {
+      .play-card { padding: 2rem 2.25rem; }
+      .play-inner { flex-direction: row; align-items: center; justify-content: space-between; gap: 2rem; }
+      .play-title { font-size: 2.75rem; }
+      .play-subtitle { font-size: 1.25rem; }
+      .devices-title { font-size: 1.5rem; }
+      .device { padding: 1.25rem .75rem; }
+      .device svg { width: 2.75rem; height: 2.75rem; }
     }
-    h1.text-2xl { font-size: 2.25rem; line-height: 1.15; }
-    .max-w-3xl{max-width:68rem}
-    @media (min-width:860px){
-      main{display:grid;grid-template-columns:1fr 1fr;column-gap:1rem}
-      main>div:first-child{grid-column:1/-1}
-      main>div.bg-surface{margin-top:.5rem;display:flex;flex-direction:column}
+    @media (min-width: 860px) {
+      main { display: grid; grid-template-columns: 1fr 1fr; column-gap: 1rem; }
+      main > div:first-child { grid-column: 1 / -1; }
+      main > div.bg-surface { display: flex; flex-direction: column; margin-top: .5rem; }
     }
-    header.pt-8{padding-top:1rem;padding-bottom:1.25rem}
-    header .mt-12{margin-top:1.25rem}
-    header .mt-4{margin-top:.25rem}
-    h1.text-2xl{font-size:1.75rem}
-    main.py-10,#notes.py-10,#faq,footer{padding-top:1.25rem;padding-bottom:1.25rem}
-    main .p-5{padding:.875rem 1rem}
-    main .mt-6{margin-top:.75rem}
-    main .mt-4{margin-top:.5rem}
-    main .py-3{padding-top:.4rem;padding-bottom:.4rem}
-    main .py-1\.5{padding-top:.2rem;padding-bottom:.2rem}
-    #notes .py-4{padding-top:.6rem;padding-bottom:.6rem}
-    summary{cursor:pointer;padding:.15rem 0}
-    details ol,details>p{margin-bottom:.5rem}
-    main>div.glow{border-color:#06B6D4;box-shadow:0 0 0 1px #06B6D4,0 0 24px rgba(6,182,212,.45)}
-    header a.text-lg{white-space:nowrap}
-    @media (max-width:520px){
-      header>div:first-child{flex-wrap:wrap;gap:.75rem}
-      header nav{width:100%}
+    @media (max-width: 699px) { .play-btn { width: 100%; } }
+    @media (max-width: 520px) {
+      header > div:first-child { flex-wrap: wrap; gap: .75rem; }
+      header nav { width: 100%; flex-wrap: wrap; gap: .75rem; }
     }
-    .help{display:inline-block;margin-top:.5rem;font-size:.8rem;color:#06B6D4;text-decoration:underline;text-underline-offset:3px}
-    #install{scroll-margin-top:1rem}
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      .play-dot { animation: none; }
+      *, *::before, *::after { scroll-behavior: auto !important; }
+    }
   </style>
 </head>
-
-<body class="bg-canvas text-ink font-sans antialiased">
+<body class="bg-canvas text-ink font-sans">
   <canvas id="snow" aria-hidden="true"></canvas>
 
   <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -234,325 +258,175 @@
   </svg>
 
   <div class="hazard" aria-hidden="true"></div>
-
   <div class="mx-auto max-w-3xl px-5 sm:px-6">
-
     <header class="border-b border-line pt-8 pb-10 sm:pt-10 sm:pb-12">
       <div class="flex items-center justify-between">
         <a href="/" class="flex items-center gap-2.5 rounded text-lg font-semibold tracking-heading text-ink">
-          <img src="assets/logo.png" alt="" width="28" height="28" class="h-7 w-7">
-          Classic Crew
+          <img src="assets/logo.png" alt="" width="28" height="28" class="h-7 w-7"> Classic Crew
         </a>
-
         <nav aria-label="Primary" class="flex gap-5 font-mono text-sm text-muted">
+          <a href="#play" class="rounded hover:text-ink">Play</a>
           <a href="#releases" class="rounded hover:text-ink">Downloads</a>
           <a href="#trailer" class="rounded hover:text-ink">Trailer</a>
           <a href="#notes" class="rounded hover:text-ink">Help</a>
           <a href="https://discord.gg/K6GKVwxb5S" target="_blank" rel="noopener noreferrer" class="rounded hover:text-ink">Discord</a>
         </nav>
       </div>
-
-      <h1 class="mt-12 max-w-xl text-2xl font-semibold leading-snug tracking-heading sm:text-3xl">
-        Relive the Past with Classic Crew.
-      </h1>
-
+      <h1 class="mt-12 max-w-xl text-2xl font-semibold leading-snug tracking-heading sm:text-3xl">Relive the Past with Classic Crew.</h1>
       <p class="mt-4 font-mono text-sm text-muted">Classic AU · 2020</p>
     </header>
 
+    <section id="play" aria-labelledby="play-heading">
+      <div class="play-card">
+        <div class="play-inner">
+          <div>
+            <span class="play-eyebrow"><span class="play-dot" aria-hidden="true"></span>Play now · No download</span>
+            <h2 id="play-heading" class="play-title">Return to the <span class="golden-age">Golden Age</span> of AU</h2>
+            <p class="play-subtitle">Play in your browser</p>
+            <p class="play-description">Jump straight into Classic Crew from any browser, on your computer or your phone. Nothing to install. Just open it and play on our servers.</p>
+            <ul class="play-points"><li>No install</li><li>Free</li><li>PC, iPhone &amp; Android</li></ul>
+          </div>
+          <div>
+            <a href="https://game.amongusclassic.xyz" target="_blank" rel="noopener noreferrer" class="play-btn">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M8 5.14v13.72a1 1 0 0 0 1.52.85l10.6-6.86a1 1 0 0 0 0-1.7L9.52 4.29A1 1 0 0 0 8 5.14z"/></svg>
+              Play Now
+            </a>
+            <p class="play-note">Opens game.amongusclassic.xyz</p>
+          </div>
+        </div>
+        <div class="devices">
+          <p class="devices-title">Works on your phone too! <span>iPhone &amp; Android</span></p>
+          <p class="devices-sub">Open the link in Safari or Chrome on your phone and you're in. No APK or IPA needed.</p>
+          <p class="devices-tip"><b>Tip:</b><span>On phones, you may need to tap "Hide toolbars" in your browser for a better experience.</span></p>
+          <ul class="device-list">
+            <li class="device"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6.5" y="2.5" width="11" height="19" rx="2.5"/><path d="M10.5 5h3"/><path d="M11 18.5h2"/></svg><b>iPhone</b><small>✓ Works</small></li>
+            <li class="device"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6.5" y="2.5" width="11" height="19" rx="1.5"/><circle cx="12" cy="5" r=".6" fill="currentColor"/><path d="M10 19h4"/></svg><b>Android</b><small>✓ Works</small></li>
+            <li class="device"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="4" width="19" height="12.5" rx="1.5"/><path d="M8.5 20h7"/><path d="M12 16.5V20"/></svg><b>PC</b><small>✓ Works</small></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
     <section id="trailer" aria-label="Trailer" style="padding-top:1.25rem">
-      <iframe class="mt-2 rounded border border-line" style="display:block;width:100%;max-width:32rem;aspect-ratio:16/9;height:auto;margin-left:auto;margin-right:auto" src="https://www.youtube.com/embed/Af634zqvSGo?si=k_qqyPACoq7W86YT" title="Classic Crew trailer" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+      <iframe class="mt-2 rounded border border-line" style="display:block;width:100%;max-width:32rem;aspect-ratio:16/9;height:auto;margin-left:auto;margin-right:auto" src="https://www.youtube.com/embed/Af634zqvSGo?si=k_qqyPACoq7W86YT" title="Classic Crew trailer" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
     </section>
 
     <main id="releases" class="py-10 sm:py-12">
-
       <div class="flex items-baseline justify-between">
         <h2 class="font-mono text-xs uppercase tracking-wider text-muted">Downloads</h2>
         <p class="font-mono text-xs text-muted">PC &amp; Mobile</p>
       </div>
 
       <div class="mt-4 rounded border border-line bg-surface p-5 sm:p-6">
-
-        <div class="flex flex-wrap items-baseline gap-x-3 gap-y-1">
-          <h3 class="text-xl font-semibold tracking-heading">Classic Crew Launcher</h3>
-          <span class="rounded-badge border px-1.5 py-0.5 font-mono text-xs border-accent text-accent">2020</span>
-        </div>
-
+        <div class="flex flex-wrap items-baseline gap-x-3 gap-y-1"><h3 class="text-xl font-semibold tracking-heading">Classic Crew Launcher</h3><span class="rounded-badge border px-1.5 py-0.5 font-mono text-xs border-accent text-accent">2020</span></div>
         <p class="mt-2 text-sm leading-relaxed text-muted">One launcher for PC with the 2020 version in it.</p>
-
         <p class="mt-6 font-mono text-xs uppercase tracking-wider text-muted">Windows &amp; Linux</p>
-
         <ul class="mt-2 divide-y divide-line border-y border-line">
-
-          <li class="flex items-center justify-between gap-4 py-3">
-            <span class="inline-flex items-center gap-1.5 rounded-badge border border-line px-2 py-0.5 font-mono text-xs text-muted">
-              <svg class="h-4 w-4" style="color:#132ED1" aria-hidden="true"><use href="#crew"/></svg>
-              Windows
-            </span>
-            <a href="https://cdn.amongusclassic.xyz/cdn/CCLaunch1.1.1.exe" target="_blank" rel="noopener noreferrer" class="btn rounded bg-accent px-3.5 py-1.5 text-sm font-medium text-canvas hover:bg-cyan-400">
-              Download
-            </a>
-          </li>
-
-          <li class="flex items-center justify-between gap-4 py-3">
-            <span class="inline-flex items-center gap-1.5 rounded-badge border border-line px-2 py-0.5 font-mono text-xs text-muted">
-              <svg class="h-4 w-4" style="color:#F5F557" aria-hidden="true"><use href="#crew"/></svg>
-              Linux (AppImage)
-            </span>
-            <a href="https://cdn.amongusclassic.xyz/cdn/CCLaunch1.1.1.AppImage" target="_blank" rel="noopener noreferrer" class="btn rounded bg-accent px-3.5 py-1.5 text-sm font-medium text-canvas hover:bg-cyan-400">
-              Download
-            </a>
-          </li>
-
-          <li class="flex items-center justify-between gap-4 py-3">
-            <span class="inline-flex items-center gap-1.5 rounded-badge border border-line px-2 py-0.5 font-mono text-xs text-muted">
-              <svg class="h-4 w-4" style="color:#a70f56" aria-hidden="true"><use href="#crew"/></svg>
-              Linux (Debian, Ubuntu, Mint, etc.)
-            </span>
-            <a href="https://cdn.amongusclassic.xyz/cdn/CCLaunch1.1.1.deb" target="_blank" rel="noopener noreferrer" class="btn rounded bg-accent px-3.5 py-1.5 text-sm font-medium text-canvas hover:bg-cyan-400">
-              Download
-            </a>
-          </li>
-
+          <li class="flex items-center justify-between gap-4 py-3"><span class="inline-flex items-center gap-1.5 rounded-badge border border-line px-2 py-0.5 font-mono text-xs text-muted"><svg class="h-4 w-4" style="color:#132ED1" aria-hidden="true"><use href="#crew"/></svg>Windows</span><a href="https://cdn.amongusclassic.xyz/cdn/CCLaunch1.1.1.exe" target="_blank" rel="noopener noreferrer" class="btn rounded bg-accent px-3.5 py-1.5 text-sm font-medium text-canvas hover:bg-cyan-400">Download</a></li>
+          <li class="flex items-center justify-between gap-4 py-3"><span class="inline-flex items-center gap-1.5 rounded-badge border border-line px-2 py-0.5 font-mono text-xs text-muted"><svg class="h-4 w-4" style="color:#F5F557" aria-hidden="true"><use href="#crew"/></svg>Linux (AppImage)</span><a href="https://cdn.amongusclassic.xyz/cdn/CCLaunch1.1.1.AppImage" target="_blank" rel="noopener noreferrer" class="btn rounded bg-accent px-3.5 py-1.5 text-sm font-medium text-canvas hover:bg-cyan-400">Download</a></li>
+          <li class="flex items-center justify-between gap-4 py-3"><span class="inline-flex items-center gap-1.5 rounded-badge border border-line px-2 py-0.5 font-mono text-xs text-muted"><svg class="h-4 w-4" style="color:#a70f56" aria-hidden="true"><use href="#crew"/></svg>Linux (Debian, Ubuntu, Mint, etc.)</span><a href="https://cdn.amongusclassic.xyz/cdn/CCLaunch1.1.1.deb" target="_blank" rel="noopener noreferrer" class="btn rounded bg-accent px-3.5 py-1.5 text-sm font-medium text-canvas hover:bg-cyan-400">Download</a></li>
         </ul>
-
         <p class="mt-4 font-mono text-xs leading-relaxed text-muted">On Windows it sets everything up for you. On Linux, grab whichever package suits your distro.</p>
         <div><a class="help" href="#install" data-help="pc">How to install</a></div>
       </div>
 
       <div class="mt-6 rounded border border-line bg-surface p-5 sm:p-6">
-
-        <div class="flex flex-wrap items-baseline gap-x-3 gap-y-1">
-          <h3 class="text-xl font-semibold tracking-heading">Standalone Mobile Versions</h3>
-          <span class="rounded-badge border px-1.5 py-0.5 font-mono text-xs border-line text-muted">Mobile</span>
-        </div>
-
+        <div class="flex flex-wrap items-baseline gap-x-3 gap-y-1"><h3 class="text-xl font-semibold tracking-heading">Standalone Mobile Versions</h3><span class="rounded-badge border px-1.5 py-0.5 font-mono text-xs border-line text-muted">Mobile</span></div>
         <p class="mt-2 text-sm leading-relaxed text-muted">The game on your phone. No launcher needed, just install and play.</p>
-
         <p class="mt-6 font-mono text-xs uppercase tracking-wider text-muted">Android &amp; iOS</p>
-
         <ul class="mt-2 divide-y divide-line border-y border-line">
-          <li class="flex items-center justify-between gap-4 py-3">
-            <span class="inline-flex items-center gap-1.5 rounded-badge border border-line px-2 py-0.5 font-mono text-xs text-muted">
-              <svg class="h-4 w-4" style="color:#50EF39" aria-hidden="true"><use href="#crew"/></svg>
-              Android (2020)
-            </span>
-            <a href="https://cdn.amongusclassic.xyz/cdn/ClassicCrew2020.apk" target="_blank" rel="noopener noreferrer" class="btn rounded bg-accent px-3.5 py-1.5 text-sm font-medium text-canvas hover:bg-cyan-400">
-              Download APK
-            </a>
-          </li>
-
-          <li class="flex items-center justify-between gap-4 py-3">
-            <span class="inline-flex items-center gap-1.5 rounded-badge border border-line px-2 py-0.5 font-mono text-xs text-muted">
-              <svg class="h-4 w-4" style="color:#D6E0F0" aria-hidden="true"><use href="#crew"/></svg>
-              iOS
-            </span>
-            <a href="https://cdn.amongusclassic.xyz/cdn/CCiOS.ipa" target="_blank" rel="noopener noreferrer" class="btn rounded bg-accent px-3.5 py-1.5 text-sm font-medium text-canvas hover:bg-cyan-400">
-              Install iPA
-            </a>
-          </li>
-
+          <li class="flex items-center justify-between gap-4 py-3"><span class="inline-flex items-center gap-1.5 rounded-badge border border-line px-2 py-0.5 font-mono text-xs text-muted"><svg class="h-4 w-4" style="color:#50EF39" aria-hidden="true"><use href="#crew"/></svg>Android (2020)</span><a href="https://cdn.amongusclassic.xyz/cdn/ClassicCrew2020.apk" target="_blank" rel="noopener noreferrer" class="btn rounded bg-accent px-3.5 py-1.5 text-sm font-medium text-canvas hover:bg-cyan-400">Download APK</a></li>
+          <li class="flex items-center justify-between gap-4 py-3"><span class="inline-flex items-center gap-1.5 rounded-badge border border-line px-2 py-0.5 font-mono text-xs text-muted"><svg class="h-4 w-4" style="color:#D6E0F0" aria-hidden="true"><use href="#crew"/></svg>iOS</span><a href="https://cdn.amongusclassic.xyz/cdn/CCiOS.ipa" target="_blank" rel="noopener noreferrer" class="btn rounded bg-accent px-3.5 py-1.5 text-sm font-medium text-canvas hover:bg-cyan-400">Install iPA</a></li>
         </ul>
-
         <p class="mt-4 font-mono text-xs leading-relaxed text-muted">These are separate from the PC launcher.</p>
         <div><a class="help" href="#install" data-help="mobile">How to install</a></div>
-
       </div>
     </main>
 
     <section id="notes" aria-labelledby="notes-heading" class="border-t border-line py-10 sm:py-12">
       <h2 id="notes-heading" class="font-mono text-xs uppercase tracking-wider text-muted">Help</h2>
-
       <dl class="mt-4 divide-y divide-line border-y border-line">
-
         <div id="install" class="grid gap-1 py-4 sm:grid-cols-[10rem_1fr] sm:gap-6">
           <dt class="font-mono text-sm text-muted">Installation</dt>
           <dd class="text-sm leading-relaxed">
-
-            <details><summary class="font-medium">Windows</summary>
-            <p class="mt-1">Download the launcher and run it. It installs everything, then you can start the game from there.</p>
-              <iframe class="rounded border border-line" style="display:block;width:100%;max-width:32rem;aspect-ratio:16/9;height:auto;margin:.5rem 0" src="https://www.youtube.com/embed/9kHOv1YEX8g?si=Txhgv_KIyfoN--TF" title="Windows install tutorial" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-            </details>
-<details><summary class="font-medium">Linux — AppImage</summary>
-            <ol class="mt-1 list-decimal space-y-1 pl-5 marker:font-mono marker:text-muted">
-              <li>Download the AppImage file.</li>
-              <li>Open a terminal in the folder containing the downloaded file.</li>
-              <li>Make it executable using:
-                <code class="font-mono text-accent">chmod +x CCLaunch1.1.1.AppImage</code>
-              </li>
-              <li>Run it by double-clicking the file or using:
-                <code class="font-mono text-accent">./CCLaunch1.1.1.AppImage</code>
-              </li>
-            </ol></details>
-<details><summary class="font-medium">Linux — Debian (.deb)</summary>
-            <ol class="mt-1 list-decimal space-y-1 pl-5 marker:font-mono marker:text-muted">
-              <li>Download the .deb package.</li>
-              <li>Open it with your distribution's software installer, or install it through a terminal using:
-                <code class="font-mono text-accent">sudo apt install ./CCLaunch1.1.1.deb</code>
-              </li>
-              <li>Once installed, open Classic Crew from your applications menu.</li>
-            </ol></details>
-<details><summary class="font-medium">Android — Standalone Game</summary>
-            <ol class="mt-1 list-decimal space-y-1 pl-5 marker:font-mono marker:text-muted">
-              <li>Download the APK file.</li>
-              <li>Allow installation from your browser or file manager if prompted.</li>
-              <li>Install the APK and open the game.</li>
-            </ol></details>
-<details><summary class="font-medium">iOS — Standalone Game</summary>
-            <p class="mt-1">
-              There are several ways to install the game on iOS:
-            </p>
-            <ol class="mt-1 list-decimal space-y-1 pl-5 marker:font-mono marker:text-muted">
-              <li>
-                <strong>TrollStore:</strong> Install using TrollStore if your device
-                and iOS version are supported.
-              </li>
-              <li>
-                <strong>Sideloading:</strong> Install the IPA using a sideloading tool
-                such as AltStore or Sideloadly.
-              </li>
-              <li>
-                <strong>ESign:</strong> Import and sign the IPA using ESign.
-                A valid signing method or certificate may be required.
-              </li>
-            </ol>
-            <p class="mt-2">
-              Availability and installation requirements depend on your iOS version,
-              device, and signing method.
-            </p></details>
-</dd>
+            <details><summary class="font-medium">Windows</summary><p class="mt-1">Download the launcher and run it. It installs everything, then you can start the game from there.</p><iframe class="rounded border border-line" style="display:block;width:100%;max-width:32rem;aspect-ratio:16/9;height:auto;margin:.5rem 0" src="https://www.youtube.com/embed/9kHOv1YEX8g?si=Txhgv_KIyfoN--TF" title="Windows install tutorial" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></details>
+            <details><summary class="font-medium">Linux — AppImage</summary><ol class="mt-1 list-decimal space-y-1 pl-5 marker:font-mono marker:text-muted"><li>Download the AppImage file.</li><li>Open a terminal in the folder containing the downloaded file.</li><li>Make it executable using: <code class="font-mono text-accent">chmod +x CCLaunch1.1.1.AppImage</code></li><li>Run it by double-clicking the file or using: <code class="font-mono text-accent">./CCLaunch1.1.1.AppImage</code></li></ol></details>
+            <details><summary class="font-medium">Linux — Debian (.deb)</summary><ol class="mt-1 list-decimal space-y-1 pl-5 marker:font-mono marker:text-muted"><li>Download the .deb package.</li><li>Open it with your distribution's software installer, or install it through a terminal using: <code class="font-mono text-accent">sudo apt install ./CCLaunch1.1.1.deb</code></li><li>Once installed, open Classic Crew from your applications menu.</li></ol></details>
+            <details><summary class="font-medium">Android — Standalone Game</summary><ol class="mt-1 list-decimal space-y-1 pl-5 marker:font-mono marker:text-muted"><li>Download the APK file.</li><li>Allow installation from your browser or file manager if prompted.</li><li>Install the APK and open the game.</li></ol></details>
+            <details><summary class="font-medium">iOS — Standalone Game</summary><p class="mt-1">There are several ways to install the game on iOS:</p><ol class="mt-1 list-decimal space-y-1 pl-5 marker:font-mono marker:text-muted"><li><strong>TrollStore:</strong> Install using TrollStore if your device and iOS version are supported.</li><li><strong>Sideloading:</strong> Install the IPA using a sideloading tool such as AltStore or Sideloadly.</li><li><strong>ESign:</strong> Import and sign the IPA using ESign. A valid signing method or certificate may be required.</li></ol><p class="mt-2">Availability and installation requirements depend on your iOS version, device, and signing method.</p></details>
+          </dd>
         </div>
-
-        <div class="grid gap-1 py-4 sm:grid-cols-[10rem_1fr] sm:gap-6">
-          <dt class="font-mono text-sm text-muted">Available Builds</dt>
-          <dd class="text-sm leading-relaxed">The PC launcher has the 2020 build. On Android and iOS you download the game itself.</dd>
-        </div>
-
-        
-
-        <div class="grid gap-1 py-4 sm:grid-cols-[10rem_1fr] sm:gap-6">
-          <dt class="font-mono text-sm text-muted">Compatibility</dt>
-          <dd class="text-sm leading-relaxed">These are old builds, so some might not install or run on newer systems. However, our staff thrive to get working on all devices.</dd>
-        </div>
-
-        <div class="grid gap-1 py-4 sm:grid-cols-[10rem_1fr] sm:gap-6">
-          <dt class="font-mono text-sm text-muted">Online Play</dt>
-          <dd class="text-sm leading-relaxed">We don't use the official AU servers. We run our own (built on Impostor), so everyone on a supported old build can play together.</dd>
-        </div>
-
-        <div class="grid gap-1 py-4 sm:grid-cols-[10rem_1fr] sm:gap-6">
-          <dt class="font-mono text-sm text-muted">Purpose</dt>
-          <dd class="text-sm leading-relaxed">We missed how AU played in 2020, so we made a place to play it that way again. If you miss it too, come join us.</dd>
-        </div>
-
-        <div class="grid gap-1 py-4 sm:grid-cols-[10rem_1fr] sm:gap-6">
-          <dt class="font-mono text-sm text-muted">Community</dt>
-          <dd class="text-sm leading-relaxed">Found a bug, want another build or just want to see updates? Come tell us on the <a href="https://discord.gg/K6GKVwxb5S" target="_blank" rel="noopener noreferrer" class="rounded underline">Classic Crew Discord</a>.</dd>
-        </div>
-
+        <div class="grid gap-1 py-4 sm:grid-cols-[10rem_1fr] sm:gap-6"><dt class="font-mono text-sm text-muted">Available Builds</dt><dd class="text-sm leading-relaxed">The PC launcher has the 2020 build. On Android and iOS you download the game itself.</dd></div>
+        <div class="grid gap-1 py-4 sm:grid-cols-[10rem_1fr] sm:gap-6"><dt class="font-mono text-sm text-muted">Compatibility</dt><dd class="text-sm leading-relaxed">These are old builds, so some might not install or run on newer systems. However, our staff thrive to get working on all devices.</dd></div>
+        <div class="grid gap-1 py-4 sm:grid-cols-[10rem_1fr] sm:gap-6"><dt class="font-mono text-sm text-muted">Online Play</dt><dd class="text-sm leading-relaxed">We don't use the official AU servers. We run our own (built on Impostor), so everyone on a supported old build can play together.</dd></div>
+        <div class="grid gap-1 py-4 sm:grid-cols-[10rem_1fr] sm:gap-6"><dt class="font-mono text-sm text-muted">Purpose</dt><dd class="text-sm leading-relaxed">We missed how AU played in 2020, so we made a place to play it that way again. If you miss it too, come join us.</dd></div>
+        <div class="grid gap-1 py-4 sm:grid-cols-[10rem_1fr] sm:gap-6"><dt class="font-mono text-sm text-muted">Community</dt><dd class="text-sm leading-relaxed">Found a bug, want another build or just want to see updates? Come tell us on the <a href="https://discord.gg/K6GKVwxb5S" target="_blank" rel="noopener noreferrer" class="rounded underline">Classic Crew Discord</a>.</dd></div>
       </dl>
     </section>
 
     <section id="faq" class="border-t border-line py-8 sm:py-10">
       <h2 class="text-xl font-semibold tracking-heading text-ink">FAQ</h2>
-      <div class="mt-4 space-y-4">
-        <div>
-          <h3 class="text-sm font-medium text-ink">Is Classic Crew affiliated with Classic Us?</h3>
-          <p class="mt-1 text-sm leading-relaxed text-muted">Nope. We're a separate project with no connection to Classic Us or any other remake. We run a 2020 build connected to our own gameserver.</p>
-        </div>
-      </div>
+      <div class="mt-4 space-y-4"><div><h3 class="text-sm font-medium text-ink">Is Classic Crew affiliated with Classic Us?</h3><p class="mt-1 text-sm leading-relaxed text-muted">Nope. We're a separate project with no connection to Classic Us or any other remake. We run a 2020 build connected to our own gameserver.</p></div></div>
     </section>
 
     <footer class="border-t border-line py-8 text-xs leading-relaxed text-muted">
       <p class="font-medium text-ink">Classic Crew · Relive the Past</p>
-      <p class="mt-2">
-        Classic Crew is an independent project and is not affiliated with, endorsed by, or sponsored by Innersloth, nor is it associated with other fan projects such as Classic Us. Among Us is a trademark of Innersloth LLC.
-      </p>
+      <p class="mt-2">Classic Crew is an independent project and is not affiliated with, endorsed by, or sponsored by Innersloth, nor is it associated with other fan projects such as Classic Us. Among Us is a trademark of Innersloth LLC.</p>
     </footer>
-
   </div>
 
   <script>
   (() => {
     if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-
     const canvas = document.getElementById("snow");
     if (!canvas) return;
     const ctx = canvas.getContext("2d");
     const rand = (min, max) => min + Math.random() * (max - min);
     let w, h, flakes, last = 0;
-
-
     function resize() {
       const dpr = window.devicePixelRatio || 1;
-      w = window.innerWidth;
-      h = window.innerHeight;
-      canvas.width = w * dpr;
-      canvas.height = h * dpr;
+      w = window.innerWidth; h = window.innerHeight;
+      canvas.width = w * dpr; canvas.height = h * dpr;
       ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
     }
-
     function makeFlake(randomY) {
-      return {
-        size: rand(2, 8),
-        x: rand(0, w),
-        y: randomY ? rand(0, h) : -20,
-        speed: rand(18, 50),
-        sway: rand(8, 22),
-        phase: rand(0, Math.PI * 2),
-        alpha: rand(0.2, 0.6)
-      };
+      return { size: rand(2, 8), x: rand(0, w), y: randomY ? rand(0, h) : -20, speed: rand(18, 50), sway: rand(8, 22), phase: rand(0, Math.PI * 2), alpha: rand(.2, .6) };
     }
-
     function draw(now) {
-      const dt = Math.min((now - last) / 1000, 0.05);
-      last = now;
-      const t = now / 1000;
-      const wind = Math.sin(t * 0.15) * 14;
+      const dt = Math.min((now - last) / 1000, .05); last = now;
+      const t = now / 1000, wind = Math.sin(t * .15) * 14;
       ctx.clearRect(0, 0, w, h);
-
       for (const f of flakes) {
-        f.y += f.speed * dt;
-        f.x += wind * dt;
+        f.y += f.speed * dt; f.x += wind * dt;
         if (f.y > h + 20) Object.assign(f, makeFlake(false));
         if (f.x > w + 20) f.x = -20;
         if (f.x < -20) f.x = w + 20;
-
-        const x = f.x + Math.sin(t * 0.8 + f.phase) * f.sway;
-        ctx.globalAlpha = f.alpha;
-
-        ctx.beginPath();
-        ctx.arc(x, f.y, f.size / 2, 0, Math.PI * 2);
-        ctx.fillStyle = "#dfeaf5";
-        ctx.fill();
+        const x = f.x + Math.sin(t * .8 + f.phase) * f.sway;
+        ctx.globalAlpha = f.alpha; ctx.beginPath(); ctx.arc(x, f.y, f.size / 2, 0, Math.PI * 2);
+        ctx.fillStyle = "#dfeaf5"; ctx.fill();
       }
       requestAnimationFrame(draw);
     }
-
     window.addEventListener("resize", resize);
-    resize();
-    flakes = Array.from({ length: 90 }, () => makeFlake(true));
+    resize(); flakes = Array.from({ length: 90 }, () => makeFlake(true));
     requestAnimationFrame(draw);
   })();
   </script>
-<script>
-(() => {
-  const ua = navigator.userAgent;
-  const mobile = /Android|iPhone|iPad|iPod/i.test(ua) ||
-    (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
-  const desktop = !mobile && /Windows|Linux/i.test(ua) && !/CrOS/.test(ua);
-  const cards = document.querySelectorAll("main > div.bg-surface");
-  if (desktop) cards[0].classList.add("glow");
-  if (mobile) {
-    cards[1].classList.add("glow");
-    cards[0].before(cards[1]);
-  }
-  document.querySelectorAll("[data-help]").forEach(link => link.addEventListener("click", () => {
-    const steps = document.querySelectorAll("#install details");
-    let i = /Linux/.test(ua) ? 1 : 0;
-    if (link.dataset.help === "mobile") i = /iPhone|iPad|iPod|Macintosh/.test(ua) ? 4 : 3;
-    steps[i].open = true;
-  }));
-})();
-</script>
+  <script>
+  (() => {
+    const ua = navigator.userAgent;
+    const mobile = /Android|iPhone|iPad|iPod/i.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
+    const desktop = !mobile && /Windows|Linux/i.test(ua) && !/CrOS/.test(ua);
+    const cards = document.querySelectorAll("main > div.bg-surface");
+    if (desktop && cards[0]) cards[0].classList.add("glow");
+    if (mobile && cards[1]) { cards[1].classList.add("glow"); cards[0].before(cards[1]); }
+    document.querySelectorAll("[data-help]").forEach(link => link.addEventListener("click", () => {
+      const steps = document.querySelectorAll("#install details");
+      let i = /Linux/.test(ua) ? 1 : 0;
+      if (link.dataset.help === "mobile") i = /iPhone|iPad|iPod|Macintosh/.test(ua) ? 4 : 3;
+      if (steps[i]) steps[i].open = true;
+    }));
+  })();
+  </script>
 </body>
 </html>
