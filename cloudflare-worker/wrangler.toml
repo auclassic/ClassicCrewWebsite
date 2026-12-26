@@ -1,0 +1,8 @@
+name = "classic-crew-news"
+main = "worker.js"
+compatibility_date = "2026-01-01"
+
+[vars]
+ALLOWED_ORIGIN = "https://amongusclassic.xyz"
+NEWS_CHANNELS = "1512533024233754875,1512604950369402880"
+
