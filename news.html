@@ -39,6 +39,13 @@
     .author-name { font-size: .875rem; font-weight: 700; }
     .post-meta { color: #697586; font-size: .7rem; }
     .post-body { margin: 0; color: #CBD2DD; font-size: .9rem; line-height: 1.65; white-space: pre-wrap; overflow-wrap: anywhere; }
+    .post-body code { padding: .1rem .3rem; border-radius: 3px; background: #080A0D; color: #E7EBF0; font-family: ui-monospace, Consolas, monospace; font-size: .82rem; }
+    .post-body a { color: #22d3ee; text-decoration: underline; text-underline-offset: 2px; }
+    .post-body blockquote { margin: .5rem 0; padding-left: .75rem; border-left: 3px solid #4B5565; color: #A6AFBD; }
+    .discord-emoji { display: inline-block; width: 1.35em; height: 1.35em; margin: 0 .08em; vertical-align: -.28em; }
+    .discord-mention { display: inline; padding: .05rem .22rem; border-radius: 3px; background: rgba(88,101,242,.2); color: #AAB5FF; }
+    .discord-spoiler { border-radius: 3px; background: #303642; color: transparent; cursor: pointer; }
+    .discord-spoiler.revealed { background: rgba(48,54,66,.45); color: inherit; }
     .post-images { display: grid; grid-template-columns: repeat(auto-fit, minmax(12rem, 1fr)); gap: .5rem; padding: 0 1.2rem 1.2rem; }
     .post-images img { width: 100%; max-height: 24rem; border-radius: 5px; background: #0B0D10; object-fit: cover; }
     .embed { margin-top: 1rem; padding: .9rem; border: 1px solid #303947; border-left: 3px solid #06B6D4; border-radius: 4px; background: #0B0D10; }
@@ -118,6 +125,109 @@
       }
     }
 
+    function appendDiscordInline(container, input, depth = 0) {
+      if (!input || depth > 8) {
+        container.append(document.createTextNode(input || ""));
+        return;
+      }
+
+      const tokens = [
+        { regex: /`([^`\n]+)`/, render: (match) => {
+          const node = element("code", "", match[1]);
+          return node;
+        }},
+        { regex: /<(a?):([^:<>]+):(\d+)>/, render: (match) => {
+          const image = element("img", "discord-emoji");
+          image.src = "https://cdn.discordapp.com/emojis/" + match[3] +
+            (match[1] ? ".gif" : ".webp") + "?size=40&quality=lossless";
+          image.alt = ":" + match[2] + ":";
+          image.loading = "lazy";
+          return image;
+        }},
+        { regex: /<(@!?|@&|#)(\d+)>/, render: (match) => {
+          const label = match[1] === "#" ? "#channel" : "@mention";
+          return element("span", "discord-mention", label);
+        }},
+        { regex: /\[([^\]\n]+)\]\((https?:\/\/[^\s)]+)\)/, render: (match) => {
+          const url = safeUrl(match[2]);
+          const link = element("a", "", match[1]);
+          if (url) {
+            link.href = url;
+            link.target = "_blank";
+            link.rel = "noopener noreferrer";
+          }
+          return link;
+        }},
+        { regex: /\|\|([\s\S]+?)\|\|/, wrapper: "span", className: "discord-spoiler" },
+        { regex: /\*\*([\s\S]+?)\*\*/, wrapper: "strong" },
+        { regex: /__([\s\S]+?)__/, wrapper: "u" },
+        { regex: /~~([\s\S]+?)~~/, wrapper: "s" },
+        { regex: /(?<!\*)\*([^*\n]+)\*(?!\*)/, wrapper: "em" },
+        { regex: /(?<!_)_([^_\n]+)_(?!_)/, wrapper: "em" },
+        { regex: /https?:\/\/[^\s<]+[^\s<.,!?;:'")\]]/, render: (match) => {
+          const url = safeUrl(match[0]);
+          const link = element("a", "", match[0]);
+          if (url) {
+            link.href = url;
+            link.target = "_blank";
+            link.rel = "noopener noreferrer";
+          }
+          return link;
+        }}
+      ];
+
+      let offset = 0;
+      while (offset < input.length) {
+        let best = null;
+        for (const token of tokens) {
+          const match = token.regex.exec(input.slice(offset));
+          if (match && (!best || match.index < best.match.index)) {
+            best = { token, match };
+          }
+        }
+        if (!best) {
+          container.append(document.createTextNode(input.slice(offset)));
+          break;
+        }
+
+        const start = offset + best.match.index;
+        if (start > offset) {
+          container.append(document.createTextNode(input.slice(offset, start)));
+        }
+
+        if (best.token.render) {
+          container.append(best.token.render(best.match));
+        } else {
+          const node = element(best.token.wrapper, best.token.className);
+          appendDiscordInline(node, best.match[1], depth + 1);
+          if (best.token.className === "discord-spoiler") {
+            node.tabIndex = 0;
+            node.title = "Reveal spoiler";
+            node.addEventListener("click", () => node.classList.add("revealed"));
+            node.addEventListener("keydown", event => {
+              if (event.key === "Enter" || event.key === " ") {
+                event.preventDefault();
+                node.classList.add("revealed");
+              }
+            });
+          }
+          container.append(node);
+        }
+        offset = start + best.match[0].length;
+      }
+    }
+
+    function appendDiscordBody(container, text) {
+      text.split("\n").forEach((line, index, lines) => {
+        const quote = line.startsWith("> ");
+        const target = quote ? element("blockquote") : container;
+        appendDiscordInline(target, quote ? line.slice(2) : line);
+        if (quote) container.append(target);
+        if (!quote && index < lines.length - 1) container.append(document.createTextNode("\n"));
+        if (quote && index < lines.length - 1) container.append(document.createTextNode("\n"));
+      });
+    }
+
     function renderPost(item) {
       const article = element("article", "post");
       const content = element("div", "post-content");
@@ -139,7 +249,11 @@
       header.append(identity);
       content.append(header);
 
-      if (item.content) content.append(element("p", "post-body", item.content));
+      if (item.content) {
+        const body = element("p", "post-body");
+        appendDiscordBody(body, item.content);
+        content.append(body);
+      }
 
       item.embeds.forEach(embed => {
         const wrapper = element("div", "embed");
@@ -151,7 +265,11 @@
           title.rel = "noopener noreferrer";
         }
         if (embed.title) wrapper.append(title);
-        if (embed.description) wrapper.append(element("p", "embed-description", embed.description));
+        if (embed.description) {
+          const description = element("p", "embed-description");
+          appendDiscordBody(description, embed.description);
+          wrapper.append(description);
+        }
         if (safeUrl(embed.image)) {
           const image = element("img");
           image.src = embed.image;

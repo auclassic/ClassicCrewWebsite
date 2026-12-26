@@ -17,7 +17,10 @@ function jsonResponse(body, status, origin) {
 function allowedOrigin(request, env) {
   const requestOrigin = request.headers.get("Origin");
   const configured = env.ALLOWED_ORIGIN || "https://amongusclassic.xyz";
-  return requestOrigin === configured ? configured : configured;
+  const isLocalOrigin = /^https?:\/\/(?:localhost|127\.0\.0\.1)(?::\d+)?$/.test(
+    requestOrigin || ""
+  );
+  return requestOrigin === configured || isLocalOrigin ? requestOrigin : configured;
 }
 
 async function discordRequest(env, path) {
@@ -139,12 +142,17 @@ export default {
     }
 
     const requestOrigin = request.headers.get("Origin");
-    if (requestOrigin && requestOrigin !== origin) {
+    const isLocalOrigin = /^https?:\/\/(?:localhost|127\.0\.0\.1)(?::\d+)?$/.test(
+      requestOrigin || ""
+    );
+    if (requestOrigin && requestOrigin !== origin && !isLocalOrigin) {
       return jsonResponse({ error: "Origin is not allowed" }, 403, origin);
     }
 
     const cache = caches.default;
-    const cacheKey = new Request(`${url.origin}/news-feed`);
+    const cacheKey = new Request(
+      `${url.origin}/news-feed?origin=${encodeURIComponent(origin)}`
+    );
     const cached = await cache.match(cacheKey);
     if (cached) return cached;
 
