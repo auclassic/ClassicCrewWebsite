@@ -1,0 +1,74 @@
+name: Submit a Classic Crew mod
+description: Submit a mod for staff review before it appears on the website.
+title: "[Mod] "
+labels:
+  - mod-submission
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Complete every required field. A staff member will test and review your submission before approving it.
+  - type: input
+    id: mod-name
+    attributes:
+      label: Mod name
+      placeholder: My client mod
+    validations:
+      required: true
+  - type: input
+    id: creator
+    attributes:
+      label: Creator / team
+      placeholder: Your name or team
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      placeholder: 1.0.0
+    validations:
+      required: true
+  - type: input
+    id: download
+    attributes:
+      label: Download URL
+      description: Use a direct HTTPS link. The submission may be declined if files cannot be inspected.
+      placeholder: https://...
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Source / proof
+      description: Link to a repository or release page, if available.
+      placeholder: https://github.com/...
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: Explain what the mod changes and why players should use it.
+    validations:
+      required: true
+  - type: textarea
+    id: installation
+    attributes:
+      label: Installation steps
+      description: Give clear, numbered installation instructions.
+      placeholder: |
+        1. Download the mod.
+        2. Extract it.
+        3. Copy the files into...
+    validations:
+      required: true
+  - type: checkboxes
+    id: declaration
+    attributes:
+      label: Declaration
+      options:
+        - label: I own this mod or have permission to distribute it.
+          required: true
+        - label: I understand staff may decline, remove, or request changes to this submission.
+          required: true
+        - label: I have checked the download for malware and included clear installation instructions.
+          required: true

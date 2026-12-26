@@ -1,0 +1,46 @@
+name: Label mod submissions
+
+on:
+  issues:
+    types: [opened]
+
+permissions:
+  issues: write
+
+jobs:
+  label-submission:
+    if: startsWith(github.event.issue.title, '[Mod]')
+    runs-on: ubuntu-latest
+    steps:
+      - name: Add submission label
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const requiredLabels = [
+              { name: 'mod-submission', color: '1D76DB', description: 'Community mod awaiting staff review' },
+              { name: 'mod-approved', color: '0E8A16', description: 'Staff-approved Classic Crew mod' }
+            ];
+
+            for (const label of requiredLabels) {
+              try {
+                await github.rest.issues.getLabel({
+                  owner: context.repo.owner,
+                  repo: context.repo.repo,
+                  name: label.name
+                });
+              } catch (error) {
+                if (error.status !== 404) throw error;
+                await github.rest.issues.createLabel({
+                  owner: context.repo.owner,
+                  repo: context.repo.repo,
+                  ...label
+                });
+              }
+            }
+
+            await github.rest.issues.addLabels({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              issue_number: context.issue.number,
+              labels: ['mod-submission']
+            });
